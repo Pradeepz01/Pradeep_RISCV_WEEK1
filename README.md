@@ -49,7 +49,7 @@ This week focuses on writing, simulating, and synthesizing Verilog designs.
 <p align="center">
   <img width="658" height="220" alt="Screenshot from 2025-09-27 18-31-54" src="https://github.com/user-attachments/assets/6adcec8f-9228-4f7a-8b27-493b5f80920b" />
 </p>
-**Hierarchical vs Flat Synthesis**
+-Hierarchical vs Flat Synthesis
 
 <p align="center">
 <img width="1076" height="365" alt="image" src="https://github.com/user-attachments/assets/7ff714ab-8426-48af-b293-2c67b73fd9bf" />
@@ -64,6 +64,14 @@ Without flattening the verilog files looks like this
 This is how we flatten the synthesis
 <p align="center">
 <img width="1208" height="766" alt="image" src="https://github.com/user-attachments/assets/63f432a1-05e4-4d9a-8ff6-2d374eaf90f0" />
+</p>
+-Various flop coding styles
+Graphical Representation of reset strategies
+<p align="center">
+<img width="939" height="250" alt="image" src="https://github.com/user-attachments/assets/a3e0050c-6b30-4237-bac9-d19b4dae3384" />
+</p>
+<p align="center">
+<img width="939" height="250" alt="image" src="https://github.com/user-attachments/assets/98e1a471-4ad7-40e0-b62b-48732db0f93c" />
 </p>
 
 
